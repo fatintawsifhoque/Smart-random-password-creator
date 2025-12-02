@@ -15,7 +15,7 @@ I built this because **most password generators are bloated** — full of ads, t
 
 ## 🚀 Try It Live
 
-👉 **[Click here](https://password-generator-fatin.vercel.app)**
+👉 **[Click here](https://smart-random-password-creator.vercel.app)**
 
 *(No installation needed — works instantly in your browser!)*
 
